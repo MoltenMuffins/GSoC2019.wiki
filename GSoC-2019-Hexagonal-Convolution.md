@@ -158,14 +158,14 @@ ___
 
 ## GSoC Questionaire
 
-* Have you participated previously in GSoC? When? With which project?
+### Have you participated previously in GSoC? When? With which project?
 No, I have not been a GSoC participant previously.
 
-* Are you also applying to other projects?
+### Are you also applying to other projects?
 Yes, I am also applying for []
 
-* Are you eligible to receive payments from Google?
+### Are you eligible to receive payments from Google?
 Yes, I am eligible to receive payments from Google.
 
-* How much time do you plan to invest in the project before, during, and after the Summer of Code?
+### How much time do you plan to invest in the project before, during, and after the Summer of Code?
 I am currently serving my full-time internship which would last until the 14th of June as part of my graduation requirement. Once I finish my internship I would be able to commit 40 hours a week (a normal work week) until the end of the project. After GSoC I'd like to continue being a part of the open source development of CTLearn as there are little to no opportunities to delve with astrophysics in Singapore.
