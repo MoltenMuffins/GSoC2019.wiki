@@ -1,0 +1,1 @@
+Hello there! Thank you for taking an interest in my application for Google Summer of Code 2019! I greatly appreciate any constructive feedback you might have for my application! You will find my Proposal entries as pages on this repo wiki.
