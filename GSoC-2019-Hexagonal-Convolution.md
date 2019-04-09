@@ -38,7 +38,7 @@ My contributions to the CTLearn repository are listed here
 
 ---
 ## Hexagonal Convolution
-#### Mentors:
+#### Mentors
 [Ari Brill](https://github.com/aribrill), [Daniel Nieto](https://github.com/nietootein) and [Tjark Miener](https://github.com/TjarkMiener)
 
 #### Project Description
