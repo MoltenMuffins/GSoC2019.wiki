@@ -61,7 +61,7 @@ Aside from the main deliverables which would be the Multi-Task Learning models w
 * A `continuous_load` function based on the work done in Dl1DataHandler which will allow us to load continuous variables (as opposed to discrete variables) in CTLearn. 
 * A data pipeline for our energy estimation and angular reconstruction models based on the `continuous_load` function
 
-For the Multi-Task Learning model, we can subdivide the main parts of the model into the `feature extractor` and the `multi-task estimator`. 
+For the Multi-Task Learning model, making reference to Multitask learning in TensorFlow with the Head API. (2019), we can subdivide the main parts of the model into the `feature extractor` and the `multi-task estimator`.
 
 Starting out, the `feature extractor` will consist of a conventional CNN model culminating in an 1d layer. If time permits, we will explore other `feature extractor` architectures.
 
@@ -165,3 +165,5 @@ I am currently serving my full-time internship which would last until the 14th o
 
 ## References
 Ruder, S. (2017).*An Overview of Multi-Task Learning in Deep Neural Networks*.*arXiv.org*. Retrieved 9 April 2019, from https://arxiv.org/abs/1706.05098
+
+Multitask learning in TensorFlow with the Head API. (2019).*Towards Data Science*. Retrieved 9 April 2019, from https://towardsdatascience.com/multitask-learning-in-tensorflow-with-the-head-api-68f2717019df
