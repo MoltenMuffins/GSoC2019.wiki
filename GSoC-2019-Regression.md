@@ -51,7 +51,7 @@ Being able to derive these two parameters from experimental data is key to maxim
 Work has been done by Ari Brill on a data loading library Dl1DataHandler. This library also includes a `reader.py` script which transforms data in the form of 1D vectors into 2D images using mapping tables specific to each telescope type.
 
 The mentors of the project have decided to use Multi-Task Learning as illustrated in Ruder, S. (2017). An overview of this approach is as follows: 
-[image:42F64B35-4C0E-4FC0-925C-2C14489CBD60-6684-00007B2D312E251D/Screenshot 2019-04-09 at 11.21.11 PM.png]
+![multi-task learning diagram](https://i.imgur.com/uFhKV85.png)
 > Input images are fed into a neural network used as a `feature extractor`.  The output layer for this `feature extractor` will then be used as input for multiple, smaller regression models which are each trained on separate tasks. Together these smaller models make up a `multi-task estimator` which are trained simultaneously. 
 
 This approach should allow us to train a model to estimate particle energy and arrival direction that generalises well on experimental data as the individual tasks would benefit from sharing lower level features.
