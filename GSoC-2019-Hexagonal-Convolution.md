@@ -29,8 +29,10 @@ My main computer is a Windows 10 desktop with a GTX970, with Windows Subsystem f
 
 ## Pull Requests
 My contributions to the CTLearn repository are listed here
+
 **Pull Requests:**
 * [Environment.yml files for Windows install #102](https://github.com/ctlearn-project/ctlearn/pull/102)
+
 **Ideas Suggested:**
 * [Versioning Enviroment.yml for different OS installations?#101](https://github.com/ctlearn-project/ctlearn/issues/101)
 
@@ -53,11 +55,9 @@ In order to implement Hexagonal Convolution, hexagonal equivalents of the follow
 * `max_pooling2d` -> `hex_max_pooling2d`
 * `average_pooling2d` -> `hex_average_pooling2d`
 
+We will also define a new `hexaconv_block` as an analogue to `conv_block`
+
 These functions will be written in Tensorflow 1.12.0 as per the current build of CTLearn. 
-
-* What do you want to achieve? What excites you about this project? Why did you choose it?
-
-* Why are you suited to work on this project?
 
 ## Programme Timeline
 Firstly, I'd like to mention that I am currently part of an internship which carries on till *14th June*. While this eats into the first week of the coding period, *I would like to reassure my mentors that I will still be able to contribute 30 hours per week* during my internship by working on CTLearn in the evenings as well as on the weekends. I also plan to further mitigate the impact of my internship through starting early on the project as well as chipping in extra hours in the subsequent weeks where needed to ensure that deliverables are met.
