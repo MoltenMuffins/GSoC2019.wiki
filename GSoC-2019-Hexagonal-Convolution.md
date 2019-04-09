@@ -28,7 +28,7 @@ I am familiar with the scikit-learn and Tensorflow libraries. Armed with these t
 I am comfortable with the use of Anaconda for package management and while I’ve learned how to use Git and GitHub a while back, I haven’t had the opportunity to use it while working with large open source projects such as CTLearn and am looking forward to it!
 
 ## Pull Requests
-My contributions to the CTLearn repository are listed here
+My contributions to the CTLearn repository are listed here.
 
 **Pull Requests:**
 * [Environment.yml files for Windows install #102](https://github.com/ctlearn-project/ctlearn/pull/102)
@@ -55,9 +55,9 @@ In order to implement Hexagonal Convolution, hexagonal equivalents of the follow
 * `max_pooling2d` -> `hex_max_pooling2d`
 * `average_pooling2d` -> `hex_average_pooling2d`
 
-We will also define a new `hexaconv_block` as an analogue to `conv_block`
+We will also define a new `hexaconv_block` as an analogue to `conv_block`.
 
-Additionally, if time permits, we will also implement `hexaconv3d`  and `hex_max_pooling3d` as analogues to `conv3d` and `max_pooling3d`
+Additionally, if time permits, we will also implement `hexaconv3d`  and `hex_max_pooling3d` as analogues to `conv3d` and `max_pooling3d`.
 
 These functions will be written in Tensorflow as part of CTLearn and the goal is to have these functions have an identical API to that of tf.layers.
 
