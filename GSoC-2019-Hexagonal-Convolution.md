@@ -66,9 +66,8 @@ Firstly, I'd like to mention that I am currently part of an internship which car
 #### Pre-GSoC  (1 April - 7 May)
 ---
 * Familiarise myself further with the CTLearn codebase
-* Understand the d1-data-handler code within CTLearn
 * Test out the [IndexedConv](https://github.com/IndexedConv/IndexedConv) and [HexagDLy](https://github.com/ai4iacts/hexagdly) libraries on a different image convolution task
-* Install local CTLearn environment and keep it up to date
+* Install a local CTLearn environment and keep it up to date
 
 ___
 #### Community Bonding Period Begins (7 May - 27 May)
@@ -82,6 +81,7 @@ By the end of the Community Bonding Period I hope to achieve:
 * Finalise which `tf.layers` functions need Hexagonal Convolution analogues
 * Understanding of the current and future objectives of CTLearn
 * Understanding of the Data Pipeline for the Cherenkov Telescope Array
+* Access to train/test data
 
 ___
 #### Coding Period Begins
